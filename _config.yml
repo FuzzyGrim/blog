@@ -54,6 +54,7 @@ defaults:
 
 email:              contact@fuzzygrim.com
 github-url:         FuzzyGrim
+linkedin-url:       xila-cai
 rss:                true
 umami:              
   url:              https://umami.fuzzygrim.com/fuzzy.js
